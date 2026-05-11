@@ -1,0 +1,410 @@
+* {                             /*caracteristicas generales*/
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Montserrat, Arial, Helvetica, sans-serif;
+    padding-bottom: 20px;
+}
+
+h1{font-size: 2.3em;}
+h2{font-size: 1.7em;
+color:rgb(40, 31, 140)}
+h3{font-size: 1.4em;
+    color: #f5c518;}
+p{font-size: 0.5em;}
+ul{list-style: none;}
+
+button {
+    font-size: 0.8em;
+    font-weight: bold;
+    padding: 3px 7px;
+    border-radius: 9px;
+    border: 1px solid rgba(0, 0, 0, 0.5em);
+    box-shadow: 0px 50px rgba(0, 0, 0, 0.9em);
+    color: beige;
+    background-color: rgb(40, 31, 140);
+}
+
+button:hover {
+    background-color: rgb(64, 87, 186);
+}
+
+.contenedor {
+    max-width: 1400px;
+    margin: auto;
+}
+
+header {  
+    position: -webkit-sticky;            /*header con logo y menú fijo*/
+    position: sticky;
+    top: 0px;
+    background-color:rgb(62, 66, 178);
+    padding: 20px;
+    font-weight: bold;                         
+}
+
+img {                       /*logo de la tienda enlace a inicio*/
+    align-items: center;
+}
+
+header .logo {
+    text-align: center;
+    margin: 0;
+    padding: 20px 15px 30px;
+    font-weight: bold;
+    color: rgb(93, 106, 208);
+    font-size: 1.7em;
+    letter-spacing: 33px;
+    justify-content: center;
+}
+
+header .contenedor {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header nav {
+    display: flex;
+    text-align: center;
+    padding-bottom: 25px;
+}
+
+header a{
+    padding: 5px 32px;
+    text-decoration: none;
+    font-weight: bold;
+    color: rgb(214, 218, 245);
+    font-size: 0.7em;
+}
+
+header a:link {color: rgb(214, 218, 245) ;}
+header a:visited {color: rgb(242, 241, 247);}
+header a:hover {color:  #f5c518;}
+header a:active {color: rgb(86, 208, 214);}
+
+
+#hero {                       /*contenedor hero personalidad de la página*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    height: 90vh;   
+    background-image: linear-gradient(
+        0deg,
+        rgba(0,0,0,0.3),
+        rgba(0,0,0,0.3)
+    )
+    ,url("/assets/images/fondoCabecera.png");
+    background-size: cover; 
+    background-repeat: no-repeat; 
+    background-position: center; 
+}
+
+#hero h1{
+    color: rgb(241, 241, 246);
+}
+
+#navegar {                    /*aside con enlaces-botón junto a imagen*/
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(143, 146, 223);
+}
+
+.adorno, aside {
+    float: left;
+    padding: 0;
+}
+
+.adorno {
+    width: 460px;
+    align-items: center;
+}
+
+aside {
+    width: 460px;
+    align-items: center;
+    padding-bottom: 30px;
+}
+
+aside a {
+    text-decoration: none;  /*color y negrita para letras enlace*/
+    font-weight: bold;
+    color: rgb(72, 56, 161);
+    font-size: 1em;
+}
+
+
+aside a:link {color: rgb(6, 1, 23) ;}
+aside a:visited {color: rgb(49, 21, 141);}
+aside a:hover {color: rgb(246, 246, 248);}
+aside a:active {color: rgb(86, 208, 214);}
+
+
+aside li{
+    padding: 7px; /*espacio entre enlaces*/
+}
+
+aside h3 {
+    align-items: center;
+    letter-spacing: 16px;
+}
+
+.electricas{                        /*guitarras*/
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid  rgb(143, 146, 223);
+    margin: 10px;
+    padding: 7px;;
+}
+.electricas p{
+    text-align: center;
+    float: left;
+    padding: 0;
+}
+
+.acustica{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid  rgb(143, 146, 223);
+    margin: 10px;
+}
+.acustica p{
+    text-align: center;
+    float: left;
+    padding: 0;
+}
+
+
+
+#navegar .contenedor {
+    text-align: center;
+    padding: 15px 32px;
+}
+
+#datosdeusuario .contenedor {     /*formulario*/
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#datosdeusuario {
+    padding: 40px;
+    background-color: darkgrey;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {      /*para el texto*/
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 1em;
+    color:  rgb(40, 31, 140);
+}
+
+.form-group input,       /*para las cajitas*/
+.form-group textarea {
+    padding: 7px;
+    font-size: 13px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 100%;
+}
+
+textarea {
+    resize: horizontal;
+}
+
+.form-group button {
+    font-size: 0.7em;
+    font-weight: bold;
+    padding: 3px 7px;
+    border-radius: 12px;
+    border: 1px solid rgba(0, 0, 0, 0.7em);
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.9em);
+    color: beige;
+    background-color: rgb(40, 31, 140);
+}
+
+button:hover {
+    background-color: rgb(64, 87, 186);
+}
+
+#cursos {                     /*tabla de actividades de la tienda*/
+    padding: 20px 20px;
+    background-color: #f9f9f9;
+    text-align: center;
+    align-items: center;
+}
+
+#tabla-cursos {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+
+#tabla-cursos td {
+    border: 3px solid #ddd;
+    padding: 10px;
+    text-align: center;
+    font-size: 0.7em;
+}
+
+#tabla-cursos caption {
+    caption-side: bottom;
+}
+
+
+#tabla-cursos td:nth-child(even){
+    background-color: rgb(175, 167, 224);
+}
+
+#tabla-cursos td:nth-child(odd){
+    background-color: rgb(216, 207, 239);
+}
+
+#tabla-cursos th {
+    background-color: rgb(62, 66, 178);
+    color: white;
+}
+
+.icon {                      /*icono fijo de wasp*/
+    position: fixed;
+    bottom: 20px;
+    right: 15px;
+    background-color: #25D366;
+    color: white;
+    font-size: 20px;
+    padding: 15px;
+    border-radius: 50%;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    text-align: center;
+}
+
+.icon:hover {
+    background-color: #128C7E;
+    color: white;
+}
+
+.icon i {
+    display: block;
+}
+
+.arriba {                    /*icono fijo volver arriba*/
+    position: fixed;
+    bottom: 20px;
+    right: 65px;
+    font-size: 9px;
+    padding: 10px;
+    border-radius: 20%;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    text-align: center;
+}
+
+.arriba i {
+    display: block;
+}
+
+.footer {                     /*footer: redes, mapa, politica de privacidad*/
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(143, 146, 223);
+}
+
+.contenedor .store-location {
+    float: right;
+    padding: 7px;
+    width: 57%;
+}
+
+.contenedor .redes {
+    float: left;
+    padding-top: 7px;
+    width: 40%;
+    padding-left: 60px;
+}
+
+.contenedor .privacidad {
+	clear: both;
+	padding: 0px;
+	width: 100%;
+	text-align: center;
+	font-size: 14px;
+	background-color: trasparent; 
+}
+
+
+h3 {
+    font-size: 1.1em;
+    margin-bottom: 10px;
+}
+
+.icons {
+    list-style: none;
+    padding: 15px;
+    font-size: 0.7em;
+}
+
+.icons li {
+    margin: 5px 0;
+}
+
+.icons a {
+    color: rgb(72, 21, 143);
+    text-decoration: none;
+}
+
+.icons a:hover {
+    color: #f5c518;
+}
+
+.icons i {
+    margin-right: 8px;
+}
+
+.store-location iframe {
+    border: none;
+    width: 100%;
+    height: 100px;
+}
+
+.privacidad a {
+    color: #f5c518;
+    text-decoration: underline;
+}
+
+.privacidad a:hover {
+    text-decoration: none;
+}
+
+
+/* Responsive para menos de 1200*/
+@media (max-width: 1200px) {
+    .footer-container {
+    flex-direction: column;
+    align-items: center;
+    }
+}
+
+
+/* Responsive para dispositivos móviles */
+@media (max-width: 700px) {
+    .footer-container {
+    flex-direction: column;
+    align-items: center;
+    }
+}
